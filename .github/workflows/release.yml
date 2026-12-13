@@ -35,12 +35,12 @@ jobs:
     outputs:
       version: ${{ steps.semver.outputs.version }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           # semver infers from history, so a shallow clone would mislead it.
           fetch-depth: 0
 
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: mbround18/paws/actions/paws-up@4ae194a691617208ffcc8c1398d27c0db6e74566 # main
         with:
           github-token: ${{ github.token }}
 
@@ -65,9 +65,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: mbround18/paws/actions/paws-up@4ae194a691617208ffcc8c1398d27c0db6e74566 # main
         with:
           github-token: ${{ github.token }}
 
@@ -129,11 +129,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           fetch-depth: 0
 
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: mbround18/paws/actions/paws-up@4ae194a691617208ffcc8c1398d27c0db6e74566 # main
         with:
           github-token: ${{ github.token }}
 
