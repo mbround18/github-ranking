@@ -71,7 +71,7 @@ RUN npm run build
 
 
 # --- Runtime ---------------------------------------------------------------
-FROM alpine:3.21 AS runtime
+FROM alpine:3.25 AS runtime
 
 # TLS roots for the GitHub API; tini so PID 1 reaps and forwards signals.
 RUN apk add --no-cache ca-certificates tini wget \
